@@ -1,0 +1,11 @@
+{
+  "id": "page-6.2-a1",
+  "kind": "page",
+  "title": "write page: インデックスAM基盤とタプル共通処理",
+  "prompt_file": "/home/hatch/workspace/postgres-wiki/deepwiki/.dwwm/tasks/page-6.2-a1.prompt.md",
+  "expected": {
+    "target_file": "/home/hatch/workspace/postgres-wiki/deepwiki/6-Access-Methods/6.2-Index-AM-Common.md"
+  },
+  "attempt": 1,
+  "issued_at": "2026-12-09T08:46:45Z"
+}

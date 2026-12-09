@@ -1,0 +1,472 @@
+{
+  "pages": [
+    {
+      "id": "1",
+      "file": "1-Overview.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "2",
+      "file": "2-Process-Architecture.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3",
+      "file": "3-Query-Processing.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "4",
+      "file": "4-Storage.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "5",
+      "file": "5-Transactions-WAL.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "6",
+      "file": "6-Access-Methods.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "7",
+      "file": "7-Concurrency.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "8",
+      "file": "8-Catalog-DDL.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "9",
+      "file": "9-Replication-Backup.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "10",
+      "file": "10-Data-Types.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "11",
+      "file": "11-Text-Search.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "12",
+      "file": "12-Utilities.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "13",
+      "file": "13-Glossary.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "2.1",
+      "file": "2-Process-Architecture/2.1-Postmaster-Startup.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "2.2",
+      "file": "2-Process-Architecture/2.2-Auxiliary-Processes.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "2.3",
+      "file": "2-Process-Architecture/2.3-Command-Loop.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "2.4",
+      "file": "2-Process-Architecture/2.4-Protocol-Auth.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.1",
+      "file": "3-Query-Processing/3.1-Lexer-Parser.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.2",
+      "file": "3-Query-Processing/3.2-Semantic-Analysis.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.3",
+      "file": "3-Query-Processing/3.3-Rewrite-Rules.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.4",
+      "file": "3-Query-Processing/3.4-Query-Planner.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.5",
+      "file": "3-Query-Processing/3.5-Executor.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.6",
+      "file": "3-Query-Processing/3.6-Node-Representation.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "4.1",
+      "file": "4-Storage/4.1-Buffer-Manager.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "4.2",
+      "file": "4-Storage/4.2-Storage-Manager-Files.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "4.3",
+      "file": "4-Storage/4.3-Async-IO.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "4.4",
+      "file": "4-Storage/4.4-Free-Space-Large-Objects.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "5.1",
+      "file": "5-Transactions-WAL/5.1-Transaction-Manager.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "5.2",
+      "file": "5-Transactions-WAL/5.2-CLOG-SLRU.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "5.3",
+      "file": "5-Transactions-WAL/5.3-WAL-Insert.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "5.4",
+      "file": "5-Transactions-WAL/5.4-Recovery-Replay.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "5.5",
+      "file": "5-Transactions-WAL/5.5-Archive-Twophase.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "5.6",
+      "file": "5-Transactions-WAL/5.6-Resource-Managers.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "6.1",
+      "file": "6-Access-Methods/6.1-Table-AM-Heap.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "6.2",
+      "file": "6-Access-Methods/6.2-Index-AM-Common.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "6.3",
+      "file": "6-Access-Methods/6.3-Btree.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "6.4",
+      "file": "6-Access-Methods/6.4-GiST-SPGiST.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "6.5",
+      "file": "6-Access-Methods/6.5-GIN.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "6.6",
+      "file": "6-Access-Methods/6.6-Hash-BRIN.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "6.7",
+      "file": "6-Access-Methods/6.7-Sequence-Tablesample.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "7.1",
+      "file": "7-Concurrency/7.1-Lock-Manager.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "7.2",
+      "file": "7-Concurrency/7.2-LWLock-Predicate.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "7.3",
+      "file": "7-Concurrency/7.3-Shared-Memory-IPC.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "8.1",
+      "file": "8-Catalog-DDL/8.1-System-Catalogs.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "8.2",
+      "file": "8-Catalog-DDL/8.2-DDL-Commands.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "8.3",
+      "file": "8-Catalog-DDL/8.3-Utility-Commands.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "8.4",
+      "file": "8-Catalog-DDL/8.4-Partitioning.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "9.1",
+      "file": "9-Replication-Backup/9.1-Physical-Replication.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "9.2",
+      "file": "9-Replication-Backup/9.2-Logical-Replication.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "9.3",
+      "file": "9-Replication-Backup/9.3-Base-Backup.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "10.1",
+      "file": "10-Data-Types/10.1-Scalar-Types.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "10.2",
+      "file": "10-Data-Types/10.2-Text-Datetime.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "10.3",
+      "file": "10-Data-Types/10.3-JSON.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "10.4",
+      "file": "10-Data-Types/10.4-Array-Range.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "10.5",
+      "file": "10-Data-Types/10.5-Network-Geo-Misc.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "10.6",
+      "file": "10-Data-Types/10.6-Function-Manager.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "11.1",
+      "file": "11-Text-Search/11.1-Full-Text-Search.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "11.2",
+      "file": "11-Text-Search/11.2-TS-Types.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "11.3",
+      "file": "11-Text-Search/11.3-Regex-Engine.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "12.1",
+      "file": "12-Utilities/12.1-Memory-Management.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "12.2",
+      "file": "12-Utilities/12.2-Caches.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "12.3",
+      "file": "12-Utilities/12.3-GUC.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "12.4",
+      "file": "12-Utilities/12.4-Error-Logging.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "12.5",
+      "file": "12-Utilities/12.5-Runtime-Statistics.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "12.6",
+      "file": "12-Utilities/12.6-Extended-Statistics.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "12.7",
+      "file": "12-Utilities/12.7-Sort-Tuplestore.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "12.8",
+      "file": "12-Utilities/12.8-Encoding-Locale.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "12.9",
+      "file": "12-Utilities/12.9-Common-Data-Structures.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "12.10",
+      "file": "12-Utilities/12.10-JIT.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.4.1",
+      "file": "3-Query-Processing/3.4-Query-Planner/3.4.1-Planner-Core.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.4.2",
+      "file": "3-Query-Processing/3.4-Query-Planner/3.4.2-Path-Search-Cost.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.4.3",
+      "file": "3-Query-Processing/3.4-Query-Planner/3.4.3-Planner-Utilities.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.4.4",
+      "file": "3-Query-Processing/3.4-Query-Planner/3.4.4-GEQO.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.5.1",
+      "file": "3-Query-Processing/3.5-Executor/3.5.1-Executor-Core.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.5.2",
+      "file": "3-Query-Processing/3.5-Executor/3.5.2-Expression-Evaluation.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.5.3",
+      "file": "3-Query-Processing/3.5-Executor/3.5.3-Scan-Nodes.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.5.4",
+      "file": "3-Query-Processing/3.5-Executor/3.5.4-Join-Agg-Nodes.md",
+      "status": "done",
+      "attempts": 1
+    },
+    {
+      "id": "3.5.5",
+      "file": "3-Query-Processing/3.5-Executor/3.5.5-Modify-Parallel.md",
+      "status": "done",
+      "attempts": 1
+    }
+  ]
+}

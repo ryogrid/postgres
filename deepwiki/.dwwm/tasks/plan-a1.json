@@ -1,0 +1,11 @@
+{
+  "id": "plan-a1",
+  "kind": "plan",
+  "title": "plan the wiki structure",
+  "prompt_file": "/home/hatch/workspace/postgres-wiki/deepwiki/.dwwm/tasks/plan-a1.prompt.md",
+  "expected": {
+    "result_file": "/home/hatch/workspace/postgres-wiki/deepwiki/.dwwm/tasks/plan-a1.result.json"
+  },
+  "attempt": 1,
+  "issued_at": "2026-12-09T08:42:48Z"
+}

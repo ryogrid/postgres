@@ -1,0 +1,11 @@
+{
+  "id": "page-10.6-a1",
+  "kind": "page",
+  "title": "write page: 関数マネージャ",
+  "prompt_file": "/home/hatch/workspace/postgres-wiki/deepwiki/.dwwm/tasks/page-10.6-a1.prompt.md",
+  "expected": {
+    "target_file": "/home/hatch/workspace/postgres-wiki/deepwiki/10-Data-Types/10.6-Function-Manager.md"
+  },
+  "attempt": 1,
+  "issued_at": "2026-12-09T08:46:45Z"
+}

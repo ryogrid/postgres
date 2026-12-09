@@ -1,0 +1,11 @@
+{
+  "id": "page-12-a1",
+  "kind": "page",
+  "title": "write page: 共通基盤ユーティリティ",
+  "prompt_file": "/home/hatch/workspace/postgres-wiki/deepwiki/.dwwm/tasks/page-12-a1.prompt.md",
+  "expected": {
+    "target_file": "/home/hatch/workspace/postgres-wiki/deepwiki/12-Utilities.md"
+  },
+  "attempt": 1,
+  "issued_at": "2026-12-09T08:46:46Z"
+}
